@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="windowTitle">
+      <string>Kullanıcı ayarları</string>
+    </property>
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>760</width>
+        <height>480</height>
+      </rect>
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QVBoxLayout" name="verticalLayout">
+        <item>
+          <widget class="QLabel" name="lblBaslik">
+            <property name="text">
+              <string>Kullanıcı ayarları</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QLineEdit" name="txtAd">
+            <property name="placeholderText">
+              <string>Kullanıcı adı</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QComboBox" name="cmbTema">
+            <item>
+              <property name="text">
+                <string>Açık</string>
+              </property>
+            </item>
+            <item>
+              <property name="text">
+                <string>Koyu</string>
+              </property>
+            </item>
+          </widget>
+        </item>
+        <item>
+          <widget class="QLabel" name="lblBoyut">
+            <property name="text">
+              <string>Yazı boyutu</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QSpinBox" name="spnBoyut">
+            <property name="maximum">
+              <number>100</number>
+            </property>
+            <property name="value">
+              <number>16</number>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QCheckBox" name="chkBildirim">
+            <property name="text">
+              <string>Bildirim</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnKaydet">
+            <property name="text">
+              <string>Kaydet</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnYukle">
+            <property name="text">
+              <string>Yükle</string>
+            </property>
+          </widget>
+        </item>
+      </layout>
+    </widget>
+  </widget>
+  <resources />
+  <connections />
+</ui>

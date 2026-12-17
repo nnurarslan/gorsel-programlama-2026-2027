@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="windowTitle">
+      <string>Günlük uygulaması</string>
+    </property>
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>760</width>
+        <height>480</height>
+      </rect>
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QVBoxLayout" name="verticalLayout">
+        <item>
+          <widget class="QLabel" name="lblBaslik">
+            <property name="text">
+              <string>Günlük uygulaması</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QTextEdit" name="txtGunluk">
+            <property name="placeholderText">
+              <string>Günlük metni</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnKaydet">
+            <property name="text">
+              <string>Kaydet</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnOku">
+            <property name="text">
+              <string>Oku</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnTemizle">
+            <property name="text">
+              <string>Temizle</string>
+            </property>
+          </widget>
+        </item>
+      </layout>
+    </widget>
+  </widget>
+  <resources />
+  <connections />
+</ui>

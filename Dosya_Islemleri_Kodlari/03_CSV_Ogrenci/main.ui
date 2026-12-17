@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="windowTitle">
+      <string>Öğrenci kayıt sistemi</string>
+    </property>
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>760</width>
+        <height>480</height>
+      </rect>
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QVBoxLayout" name="verticalLayout">
+        <item>
+          <widget class="QLabel" name="lblBaslik">
+            <property name="text">
+              <string>Öğrenci kayıt sistemi</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QLineEdit" name="txtNo">
+            <property name="placeholderText">
+              <string>Numara</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QLineEdit" name="txtAd">
+            <property name="placeholderText">
+              <string>Ad Soyad</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QSpinBox" name="spnNot">
+            <property name="maximum">
+              <number>100</number>
+            </property>
+            <property name="value">
+              <number>85</number>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnEkle">
+            <property name="text">
+              <string>Ekle</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnListele">
+            <property name="text">
+              <string>Listele</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QTableWidget" name="tablo" />
+        </item>
+      </layout>
+    </widget>
+  </widget>
+  <resources />
+  <connections />
+</ui>

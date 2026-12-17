@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="windowTitle">
+      <string>Excel görüntüleyici</string>
+    </property>
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>760</width>
+        <height>480</height>
+      </rect>
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QVBoxLayout" name="verticalLayout">
+        <item>
+          <widget class="QLabel" name="lblBaslik">
+            <property name="text">
+              <string>Excel görüntüleyici</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnAc">
+            <property name="text">
+              <string>Excel aç</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnKaydet">
+            <property name="text">
+              <string>Farklı kaydet</string>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <widget class="QTableWidget" name="tablo" />
+        </item>
+        <item>
+          <widget class="QLabel" name="lblDurum">
+            <property name="text">
+              <string>Dosya seçiniz</string>
+            </property>
+          </widget>
+        </item>
+      </layout>
+    </widget>
+  </widget>
+  <resources />
+  <connections />
+</ui>
