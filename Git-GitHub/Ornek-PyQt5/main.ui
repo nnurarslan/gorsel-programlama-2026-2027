@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>400</width><height>210</height></rect></property>
+  <property name="windowTitle"><string>Git Ders Örneği</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item><widget class="QLabel" name="lblAd"><property name="text"><string>Adınız:</string></property></widget></item>
+    <item><widget class="QLineEdit" name="txtAd"><property name="placeholderText"><string>Adınızı yazınız</string></property></widget></item>
+    <item><widget class="QPushButton" name="btnGoster"><property name="text"><string>Selamla</string></property></widget></item>
+    <item><widget class="QLabel" name="lblSonuc"><property name="text"><string>Sonuç burada görünecek.</string></property></widget></item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
